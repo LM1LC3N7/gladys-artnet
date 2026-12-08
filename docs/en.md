@@ -134,3 +134,5 @@ go to the last valid one.
 
 Nothing leaves your local network. `/data` keeps the node address and the
 universe, address and profile of each fixture (not their names).
+
+Art-Net and its logo are trademarks of Artistic Licence Engineering Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Artistic Licence Engineering Ltd. Art-Net™ Designed by and Copyright Artistic Licence Engineering Ltd.

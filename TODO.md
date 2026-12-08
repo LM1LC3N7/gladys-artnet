@@ -30,6 +30,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; art-net.org.uk encourages the Art-Net logo on products, docs and marketing (credit required: Art-Net™ Designed by and Copyright Artistic Licence Engineering Ltd.); logo from the official kit https://art-net.org.uk/downloads/art-net_master_logo.zip
 - **Version 0.1.0 set by hand** (package.json, package-lock.json, manifest,
   `docker_image` tag) for the first milestone; from now on the Release
   workflow owns it.

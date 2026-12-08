@@ -145,3 +145,5 @@ Blackout partent vers la dernière adresse valide.
 
 Rien ne quitte votre réseau local. `/data` garde l’adresse du nœud et l’univers,
 l’adresse et le profil de chaque projecteur (pas leurs noms).
+
+Art-Net et son logo sont des marques de Artistic Licence Engineering Ltd. Cette intégration est non officielle, sans lien avec Artistic Licence Engineering Ltd ni approuvée par Artistic Licence Engineering Ltd. Art-Net™ Designed by and Copyright Artistic Licence Engineering Ltd.
